@@ -1,1 +1,1 @@
-# day2-git
+This is my GitHub practice project.
